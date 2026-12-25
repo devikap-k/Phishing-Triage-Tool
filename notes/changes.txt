@@ -1,0 +1,2 @@
+Change 1: skip sender mismatch for mailing lists. dev false alarms 12 -> 1, caught 21 -> 21, accuracy 59% -> 70%. Risk: attacker can fake List-Id.
+Change 2: added lure words, unrelated-link check and cutt.us. dev caught 21 -> 38, false alarms stayed 1, accuracy 70% -> 87%.

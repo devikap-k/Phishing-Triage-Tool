@@ -1,0 +1,7 @@
+.env
+samples/
+cache.json
+reports/*.txt
+reports/*.csv
+__pycache__/
+*.bak

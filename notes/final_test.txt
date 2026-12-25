@@ -1,0 +1,9 @@
+
+Emails checked        : 400 (unreadable: 0)
+Phishing caught       : 105   missed: 95
+Legit passed          : 190   wrongly flagged: 10
+Accuracy              : 73.8%
+Precision             : 91.3%
+Detection rate        : 52.5%
+False positive rate   : 5.0%
+Details saved to /home/devika01/Projects/phishing-triage-tool/reports/results_test.csv
